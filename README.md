@@ -111,10 +111,8 @@ docker compose down -v
 | `DB_NAME` | `electro_pi` | Database name |
 | `DB_USER` | `postgres` | Database user |
 | `DB_PASS` | `postgres` | Database password |
-| `JWT_SECRET` | — | **Required.** Secret key used to sign JWTs |
+| `JWT_SECRET` | `your_jwt_secret` | Secret key used to sign JWTs — change this in production |
 | `JWT_EXPIRES_IN` | `7d` | Token expiry — any value accepted by the `ms` library |
-
-> **Note:** `JWT_SECRET` has no default and must be set before starting the server. Use a long random string in production (e.g. `openssl rand -hex 64`).
 
 ---
 
